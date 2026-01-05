@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elegance Beauty Trading Ltd.</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+        background-color: #fffafc;
+        color: #333;
+    }
+    header {
+        background-color: #ff4d6d;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+    }
+    nav {
+        background-color: #ffccd5;
+        padding: 10px 0;
+        text-align: center;
+    }
+    nav a {
+        color: #333;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+    nav a:hover {
+        color: #ff4d6d;
+    }
+    section {
+        padding: 50px 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+    h1, h2 {
+        color: #ff4d6d;
+    }
+    footer {
+        background-color: #ffccd5;
+        color: #333;
+        text-align: center;
+        padding: 20px 0;
+    }
+    .contact-form input, .contact-form textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 5px 0 15px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    .contact-form button {
+        background-color: #ff4d6d;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        font-size: 16px;
+        border-radius: 5px;
+    }
+    .contact-form button:hover {
+        background-color: #e63b5a;
+    }
+    .social-icons a {
+        margin: 0 10px;
+        text-decoration: none;
+        font-size: 24px;
+        color: #ff4d6d;
+    }
+    .social-icons a:hover {
+        color: #e63b5a;
+    }
+    .shop-item {
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        padding: 20px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .shop-item img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+    .shop-item button {
+        background-color: #ff4d6d;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        margin-top: 10px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+    .shop-item button:hover {
+        background-color: #e63b5a;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Elegance Beauty Trading Ltd.</h1>
+    <p>Discover our collection. Embrace your elegance. Feel confident every day.</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#products">Products</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to Elegance Beauty Trading Ltd.</h2>
+    <p>At Elegance Beauty Trading Ltd., we believe that true beauty comes from confidence and self-care. We are dedicated to providing high-quality cosmetics and skincare products that enhance your natural elegance.</p>
+    <p>From luxurious skincare to trendy makeup, our products are carefully selected to ensure safety, quality, and effectiveness. Whether you’re preparing for a special occasion or refreshing your daily routine, Elegance Beauty Trading Ltd. is here to help you shine.</p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>I like every part of my work. I have been interested in working with cosmetics since childhood, so I started this work, and gradually, with hard work, I built my own company. Elegance Beauty Trading Ltd. is the result of passion, dedication, and love for beauty.</p>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+    <ul>
+        <li>Luxury Skincare</li>
+        <li>Makeup Essentials</li>
+        <li>Lipsticks & Lip Gloss</li>
+        <li>Face Masks & Treatments</li>
+        <li>And much more...</li>
+    </ul>
+</section>
+
+<section id="shop">
+    <h2>Shop Online</h2>
+    <div class="shop-item">
+        <img src="https://via.placeholder.com/300x200.png?text=Luxury+Skincare" alt="Luxury Skincare">
+        <h3>Luxury Skincare Set</h3>
+        <p>Price: £50</p>
+        <button>Buy Now</button>
+    </div>
+    <div class="shop-item">
+        <img src="https://via.placeholder.com/300x200.png?text=Lipstick" alt="Lipstick">
+        <h3>Matte Lipstick</h3>
+        <p>Price: £15</p>
+        <button>Buy Now</button>
+    </div>
+    <div class="shop-item">
+        <img src="https://via.placeholder.com/300x200.png?text=Face+Mask" alt="Face Mask">
+        <h3>Hydrating Face Mask</h3>
+        <p>Price: £20</p>
+        <button>Buy Now</button>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> 10 Beauty Square, London, W1F 8XY, United Kingdom</p>
+    <p><strong>Phone:</strong> +44 20 7946 0999</p>
+    <p><strong>Email:</strong> contact@elegancebeauty.com</p>
+
+    <h3>Send Us a Message</h3>
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <h3>Follow Us</h3>
+    <div class="social-icons">
+        <a href="#" target="_blank">Instagram</a>
+        <a href="#" target="_blank">Facebook</a>
+        <a href="#" target="_blank">Twitter</a>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Elegance Beauty Trading Ltd. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
